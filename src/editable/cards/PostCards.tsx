@@ -95,16 +95,9 @@ export function postHref(task: TaskKey, post: SitePost, route = `/${task}`) {
  * ------------------------------------------------------------------ */
 
 export function PostKicker({ post, tone = 'ink' }: { post?: SitePost | null; tone?: 'ink' | 'light' }) {
-  const date = getEditableDate(post)
   return (
     <span className={`pm-mono flex flex-wrap items-center gap-x-2.5 gap-y-1 ${tone === 'light' ? 'text-white/60' : 'text-[var(--slot4-accent)]'}`}>
       <span className="truncate">{getEditableCategory(post)}</span>
-      {date ? (
-        <>
-          <span className={tone === 'light' ? 'text-white/25' : 'text-[var(--slot4-soft-muted-text)]'}>/</span>
-          <span className={tone === 'light' ? 'text-white/45' : 'text-[var(--slot4-soft-muted-text)]'}>{date}</span>
-        </>
-      ) : null}
     </span>
   )
 }

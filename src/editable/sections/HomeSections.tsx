@@ -395,7 +395,6 @@ export function EditableMagazineSplit(props: HomeSectionProps) {
         href: postHref(task.key, post, task.route),
         image: hasEditablePostImage(post) ? getEditablePostImage(post) : '',
         category: getEditableCategory(post),
-        date: getEditableDate(post),
       })),
     }
   })
