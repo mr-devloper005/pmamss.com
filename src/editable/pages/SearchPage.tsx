@@ -94,7 +94,7 @@ function SearchResultCard({ post, index }: { post: SitePost; index: number }) {
 
       <div className="flex min-w-0 flex-1 flex-col p-6">
         <span className="pm-mono text-[var(--slot4-soft-muted-text)]">
-          {getEditableDate(post) || `Result ${String(index + 1).padStart(2, '0')}`}
+          {`Result ${String(index + 1).padStart(2, '0')}`}
         </span>
         <h2 className={`editable-display mt-2.5 line-clamp-3 font-semibold leading-snug ${wide ? 'text-[1.5rem] sm:text-[1.9rem]' : 'text-[1.2rem]'}`}>
           {post.title}

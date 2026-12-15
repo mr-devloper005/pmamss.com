@@ -256,7 +256,7 @@ function RowCard({ post, href, index }: { post: SitePost; href: string; index: n
       <span className="min-w-0 flex-1">
         <span className="pm-mono block truncate text-[var(--tk-accent)]">
           {readCategory(post, 'Post')}
-          {getEditableDate(post) ? ` · ${getEditableDate(post)}` : ''}
+          
         </span>
         <span className="editable-display mt-1.5 block line-clamp-2 text-[1.05rem] font-semibold leading-snug sm:text-[1.2rem]">{post.title}</span>
         <span className="mt-1.5 hidden line-clamp-1 text-sm text-[var(--tk-muted)] sm:block">{readSummary(post, 130)}</span>
