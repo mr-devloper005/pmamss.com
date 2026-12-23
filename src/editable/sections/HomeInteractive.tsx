@@ -21,7 +21,6 @@ export type AreaPreviewPost = {
   href: string
   image: string
   category: string
-  date: string
 }
 
 export type AreaPanel = {
@@ -109,7 +108,6 @@ export function EditableAreaSwitcher({ areas }: { areas: AreaPanel[] }) {
                 <span className="min-w-0 flex-1">
                   <span className="pm-mono block truncate text-[var(--slot4-soft-muted-text)]">
                     {post.category}
-                    {post.date ? ` · ${post.date}` : ''}
                   </span>
                   <span className="editable-display mt-1 block line-clamp-2 text-[0.98rem] font-semibold leading-snug text-[var(--slot4-page-text)]">
                     {post.title}
